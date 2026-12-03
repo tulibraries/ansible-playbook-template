@@ -6,9 +6,9 @@ verify_ssl = true
 [dev-packages]
 
 [packages]
-ansible = "==12.2.0"
+ansible = ">=15.0.0,<16"
 ansible-lint = "*"
 cryptography = "*"
 
 [requires]
-python_version = "3.12"
+python_version = "3.14"
